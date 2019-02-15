@@ -9,6 +9,7 @@
  - Amanha: `DateTime.Today.AddDays(1)` *se for o ultimo dia troca de mes/ano automatico*
  - Ontem: `DateTime.Today.AddDays(-1)` *mesma coisa se for o primeiro dia do mes*
  - Mes que vem: `DateTime.Today.AddMonths(1)` *se o proximo mes tiver menos dias, vai pro ultimo dia do mes q vem*
+ - Outras: `new DateTime(1987, 9, 2)` *vai até o milisegundo -> DateTime(int year, int month, int day, int hour, int minute, int second, int millisecond)*
 
 ### Convertendo de string para DateTime
 
